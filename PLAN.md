@@ -180,7 +180,7 @@ Cesta k tomu byla dvoukroková: nejdřív se web spustil na zaparkované `buliba
 
 19. **Ověřit, že pošta na doméně chodí** — poslat si testovací zprávu. Teprve pak dál.
 20. Zrušit starou inPage prezentaci u CZECHIA.COM. Pokud na stejném tarifu visí i schránka, nejdřív vyřešit její přesun (kapitola 6).
-21. Google Search Console: ověřit doménu a odeslat `https://buliban.eu/sitemap-index.xml`.
+21. Google Search Console: ověřit doménu a odeslat `https://buliban.cz/sitemap-index.xml`. ✅ hotovo 2. 12. 2026
 
 ---
 
